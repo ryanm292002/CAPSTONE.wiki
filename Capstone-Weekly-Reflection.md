@@ -9,4 +9,7 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 # Week 3 reflection
 
 - Sort out everything for meeting with Joe
+- Started using/ conforming scripts for use at Willkie
+- Created free pyanywhere account
+
 
