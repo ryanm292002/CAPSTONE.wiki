@@ -19,7 +19,7 @@ While this mostly has been a freelancing project, recently the Internship I work
 
 1). Creating a script that intakes a CSV file with a list of URLS in left most column, outputs a csv file with # of malicious ratings on VT. 
 - This task was assigned to me in week 2 of the sprint
-https://www.virustotal.com/api/v3/urls
+- Endpoint: https://www.virustotal.com/api/v3/urls
 
 2.) Create a script that intakes hashes, uses different endpoint 
 https://www.virustotal.com/api/v3/files/{id}
