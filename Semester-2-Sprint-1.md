@@ -14,6 +14,18 @@ Sprint 1 objectives:
 - Meet with Joe at one point or another
 
 
+# CSV scripts
+While this mostly has been a freelancing project, recently the Internship I work has come across some needs for the scripts I have been writing. The idea of combining APIS did come from them, so its now come apparent there maybe some new side quests to complete in regards to the scripts as I only have one API key to work with @ 500 entries a day. These tasks have been given to me during work but since they will probably be in someway incorporated into my tool, I have been working on these during free time aswell. 
+
+1). Creating a script that intakes a CSV file with a list of URLS in left most column, outputs a csv file with # of malicious ratings on VT. 
+- This task was assigned to me in week 2 of the sprint
+https://www.virustotal.com/api/v3/urls
+
+2.) Create a script that intakes hashes, uses different endpoint 
+https://www.virustotal.com/api/v3/files/{id}
+
+
+
 
 
 
