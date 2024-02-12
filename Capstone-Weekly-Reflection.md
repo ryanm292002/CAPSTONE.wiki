@@ -10,6 +10,11 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 
 - Sort out everything for meeting with Joe
 - Started using/ conforming scripts for use at Willkie
-- Created free pyanywhere account
+- Created free anywhere account
 
+
+# Week 4 reflection
+- Overall this was a good week, really fleshed out some obstacles and
+- met with Joe and engineer at internship to go over some objectives of the tool
+- Finished working on generating a CSV script for VT. (both hashes and URL)
 
