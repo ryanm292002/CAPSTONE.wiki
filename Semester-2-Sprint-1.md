@@ -24,6 +24,10 @@ While this mostly has been a freelancing project, recently the Internship I work
 https://www.virustotal.com/api/v3/files/{id}
 
 
+References:
+https://docs.python.org/3/library/csv.html
+https://github.com/dbrennand/virustotal-python/blob/master/examples/scan_file.py
+
 
 
 
