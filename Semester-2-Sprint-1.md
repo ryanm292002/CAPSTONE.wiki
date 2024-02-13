@@ -10,7 +10,6 @@ Sprint 1 objectives:
 - Continue to work on other APIs besides Virus total (research, testing)
 - Generate new ways to innovate the web tool
 - Start formulating an all in one script
-- Start generating front end
 - Meet with Joe at one point or another
 
 
