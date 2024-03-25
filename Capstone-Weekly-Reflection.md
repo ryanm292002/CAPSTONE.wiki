@@ -24,14 +24,17 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 - Changed up the python script just a tiny bit to include the flask part so the front end actually works with the python
 - Added a few extra pages to the html so its not just the homepage where the tool will be help
 - Continue working at it little by little, working on it small amounts every day is great for the mental 
+- Ive done html before but not since like Junior year of HS, this has been a good time to rehash the structure of coding html. My front end dosnt need to be the best website ever but id like it to be a good baseline by the end of sprint 4 so when people visit it from a wide array of devices they will be able to actually use it, the main goal is functionality at first, cool design/script stuff later.
 
 # week 9 reflection
 - Break week academics wise, still need to meat deadlines in regards to work and the capstone project
 - Still continuing to add python code, fix up the front end with some smaller features that just increase functionality
 - Worked on the script that pulls from excel files aswell, figuring out how to add that to the tool
+- Research more free apis
 
 # week 10 reflection
-- Been starting to run into limitation issues with my accounts, due to personal testing for this project aswell as testing for work where they want me to use the script for virus total//otx//mxtoolbox api as were wokring on cleaning up an email block list
+- Been starting to run into limitation issues with my accounts, due to personal testing for this project aswell as testing for work where they want me to use the script for virus total//otx//mxtoolbox api as were working on cleaning up an email block list
 - Continue to work on front end
 - Start looking into cloud solutions (whatevers cheapest most likely) in order to get it hosted. I really want a fleshed out front end before I commit to anything though, this needs to get done in Week 11
+- Developing a risk meter of my own for the tool based upon the results of the total findings of every api that was pulled from
 
