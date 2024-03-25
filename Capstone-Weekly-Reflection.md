@@ -18,3 +18,20 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 - met with Joe and engineer at internship to go over some objectives of the tool
 - Finished working on generating a CSV script for VT. (both hashes and URL)
 
+
+# week 8 reflection
+- Worked on the front end for the most part
+- Changed up the python script just a tiny bit to include the flask part so the front end actually works with the python
+- Added a few extra pages to the html so its not just the homepage where the tool will be help
+- Continue working at it little by little, working on it small amounts every day is great for the mental 
+
+# week 9 reflection
+- Break week academics wise, still need to meat deadlines in regards to work and the capstone project
+- Still continuing to add python code, fix up the front end with some smaller features that just increase functionality
+- Worked on the script that pulls from excel files aswell, figuring out how to add that to the tool
+
+# week 10 reflection
+- Been starting to run into limitation issues with my accounts, due to personal testing for this project aswell as testing for work where they want me to use the script for virus total//otx//mxtoolbox api as were wokring on cleaning up an email block list
+- Continue to work on front end
+- Start looking into cloud solutions (whatevers cheapest most likely) in order to get it hosted. I really want a fleshed out front end before I commit to anything though, this needs to get done in Week 11
+
