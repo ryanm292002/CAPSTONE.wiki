@@ -30,7 +30,7 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 - Break week academics wise, still need to meat deadlines in regards to work and the capstone project
 - Still continuing to add python code, fix up the front end with some smaller features that just increase functionality
 - Worked on the script that pulls from excel files aswell, figuring out how to add that to the tool
-- Research more free apis
+- Research more free apis, URLVOID will be added to the project
 
 # week 10 reflection
 - Been starting to run into limitation issues with my accounts, due to personal testing for this project aswell as testing for work where they want me to use the script for virus total//otx//mxtoolbox api as were working on cleaning up an email block list
