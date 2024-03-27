@@ -1,4 +1,4 @@
-_**Found out another student in our class is essentially doing the same project, I guess the best form of flattery is when someone imitates**_
+
 
 - My tool is gonna be more than just VT, the main goal of this sprint was getting other APIs working to scan domains/URLs
 
