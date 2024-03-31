@@ -66,6 +66,42 @@ This was a great third api to add and focuses on a more categorical rating on th
 
 
 
+# Front End:
+
+1. Setting up the flask app wasnt terrible after using the documentation. HTML and CSS ive done before so really all that needed to be done was setting up the routes to the specific html pages (index, contact and about for now) as well as setting the variables of each result of the functions set inside of the search bar on the index page.
+
+2. Index.html is essentially app.py and the main homepage where the search bar is that actually utilizes the various apis
+
+
+3. about.html and contact.html are linked on the menu bar and are extra pages created with basic html and css. About page is just a little more information about the tool and contact is just to provide feedback to myself regarding the tool. 
+
+4. results.html is where the actual results are displayed, needs to be in same directory as the app and then can be linked (vt_result below is linked on app.py):
+
+```
+<body>
+    <div id="content">
+        <h2>VirusTotal Results</h2>
+        <p>{{ vt_result }}</p>
+```
+
+app.py:
+    ```    return render_template('results.html', vt_result=vt_result, otx_result=otx_result, score_result=score_result, sb_result=sb_result, risk_score_percentage=risk_score_percentage, error_message=error_message) ```
+
+
+
+# Starting to host the web app
+
+I've run into some issues but this was a last issue part of this sprint, this would obviously be a main task for sprint #4. 
+- https://www.pythonanywhere.com/pricing/
+
+![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/75489d68-8cc8-478f-898f-b304d9e97b97)
+![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/c9c22e62-8292-4148-98d9-df44d19fa4c0)
+
+
+
+
+
+
 
 
 
