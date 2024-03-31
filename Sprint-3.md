@@ -20,14 +20,16 @@ References:
 - https://medium.com/techcrush/how-to-render-html-file-in-flask-3fbfb16b47f6
 - https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3
 - **https://flask.palletsprojects.com/en/3.0.x/api/#flask.flask**
+- https://flask-limiter.readthedocs.io/en/stable/ ( flask limiter package/module documentation) 
 
 - Taking python scripts from individual apis and converting them into one file that combines the individual scripts:
   [See the apps code here](https://github.com/ryanm292002/CAPSTONE/blob/main/workingCODE/app.py)
 
 ``` 
-    @app.route('/', methods=['GET', 'POST']) 
+    @app.route('/', methods=['GET', 'POST'])  #routes the below code to the index.html file, essentially how the search bar functions on the homepage
     @limiter.limit("3/minute")  # Rate limit: max 3 requests per minute 
-   
+    @app.route('/contact')    # Routes to the individual pages, there's also one for the about page
+     
 
 ```
 
@@ -35,6 +37,17 @@ References:
 
 Reference:
 https://docs.python.org/3/library/urllib.parse.html
+
+
+# VT Function
+
+
+# OTX Function
+ Reference:
+ - (OTXv2 package documentation) https://github.com/AlienVault-OTX/OTX-Python-SDK
+
+
+# Google Safe browsing function 
 
 
 
