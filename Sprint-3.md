@@ -28,10 +28,12 @@ References:
     @app.route('/', methods=['GET', 'POST'])  #routes the below code to the index.html file, essentially how the search bar functions on the homepage
     @limiter.limit("3/minute")  # Rate limit: max 3 requests per minute 
     @app.route('/contact')    # Routes to the individual pages, there's also one for the about page
-     
-
 ```
 # Grabbing domain from url (get_domain_from_url):
+
+- The functions work best with just a simple domain, for example:
+
+https://domain.com/directory/directory2+=bflehehife124j1riji/directory3/daakdaskjfe is going to run into errors while domain.com will work alot more smoothly for the tool. What the function does through the use of specific actions to the package "urllib.parse" is parse the SLD and TLD from the full URL given which is whatever's entered into the search bar.
 
 Reference:
 https://docs.python.org/3/library/urllib.parse.html
