@@ -40,6 +40,8 @@ https://docs.python.org/3/library/urllib.parse.html
 
 
 # VT Function
+Reference: 
+- (VT package documentation) https://github.com/dbrennand/virustotal-python
 
 
 # OTX Function
