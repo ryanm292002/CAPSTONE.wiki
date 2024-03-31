@@ -52,7 +52,7 @@ This has been setup for awhile now and overall functions well but is also the ma
 
 # Google Safe Browsing Function
 Reference:
-- (pysafebrowsing package documentation) https://github.com/fhightower/pysafebrowsing
+- (pysafebrowsing package documentation) https://github.com/Te-k/pysafebrowsing
 - https://developers.google.com/safe-browsing/v4/usage-limits#:~:text=There%20is%20no%20cost%20for,Safe%20Browsing%20API%20community%20forum.
 
 The Google Safe Browsing API has been simple to setup with the APIs that we already have setup in the previous sprints. Google safebrowsing pretty much detects within their own database whether URLs are malicious or not, and even warns users with the big red warning screen before users visit it. Having this API works great with the tool. Having a malicious rating from google widely affects my risk score rating on the tool.
