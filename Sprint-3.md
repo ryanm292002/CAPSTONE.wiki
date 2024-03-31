@@ -117,6 +117,19 @@ if the Virus total result was above 0 then +25 is added to rating score, if OTX 
 ```
 
 
+# Outcomes of the project so far:
+
+So far the only thing I really need is to get this thing hosted, refine the front end aswell as add atleasat 1 more api to the backend. I think in regards to sprint 3 I did some large tasks that really have brought this thing together. 
+
+1. Google Safe browsing api
+2. Create the application via flask aswell as create routes to html pages for the front end
+3. Integration of VT and OTX scripts into the application
+4. Domain parse function to allow application to run more smoothly.
+5. Created a limiter that sets the application to only be used 3 times per minute (still needs work in sprint 4)
+6. Created a rating system out of 100 based on the results
+7. Created a custom message/final recommendation based on the rating results of the tool.
+
+
 
 
 
