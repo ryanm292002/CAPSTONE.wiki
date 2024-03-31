@@ -24,7 +24,11 @@ References:
 - Taking python scripts from individual apis and converting them into one file that combines the individual scripts:
   [See the apps code here](https://github.com/ryanm292002/CAPSTONE/blob/main/workingCODE/app.py)
 
-``` @app.route('/', methods=['GET', 'POST']) ```
+``` @app.route('/', methods=['GET', 'POST']) 
+    @limiter.limit("3/minute")  # Rate limit: max 3 requests per minute 
+   
+
+```
 
 # Grabbing domain from url (get_domain_from_url):
 
