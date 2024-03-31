@@ -15,17 +15,14 @@ I have a front end developed but it just needs some additions + one or two last 
 # Flask App Setup
 
 References: 
-
 - https://flask.palletsprojects.com/en/3.0.x/tutorial/factory/
 - https://www.digitalocean.com/community/tutorials/how-to-create-your-first-web-application-using-flask-and-python-3
 - https://medium.com/techcrush/how-to-render-html-file-in-flask-3fbfb16b47f6
 - https://www.digitalocean.com/community/tutorials/how-to-make-a-web-application-using-flask-in-python-3
-- ** https://flask.palletsprojects.com/en/3.0.x/api/#flask.flask**
+- **https://flask.palletsprojects.com/en/3.0.x/api/#flask.flask**
 
 - Taking python scripts from individual apis and converting them into one file that combines the individual scripts:
   [See the apps code here](https://github.com/ryanm292002/CAPSTONE/blob/main/workingCODE/app.py)
-
-
 
 # Grabbing domain from url (get_domain_from_url):
 
