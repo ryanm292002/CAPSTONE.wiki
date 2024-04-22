@@ -35,6 +35,17 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 # week 10 reflection
 - Been starting to run into limitation issues with my accounts, due to personal testing for this project aswell as testing for work where they want me to use the script for virus total//otx//mxtoolbox api as were working on cleaning up an email block list
 - Continue to work on front end
-- Start looking into cloud solutions (whatevers cheapest most likely) in order to get it hosted. I really want a fleshed out front end before I commit to anything though, this needs to get done in Week 11
+- Start looking into cloud solutions (whatever's cheapest most likely) in order to get it hosted. I really want a fleshed out front end before I commit to anything though, this needs to get done in Week 11
 - Developing a risk meter of my own for the tool based upon the results of the total findings of every api that was pulled from
+
+
+# Week 11 Reflection
+- At this point in the project I have the following: 
+1. Virus Total API
+2. OTX API
+3. Good baseline for a flask application backend setup
+4. Basic html templates setup with proper routes inside the application so the html pages essentially function like any other website, just with the python script running in the input text box
+
+
+# Week 12 Reflection
 
