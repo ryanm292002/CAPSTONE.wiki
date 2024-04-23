@@ -48,4 +48,8 @@ Figured out how I wanted to host the webapp. Also got the Kanban board sorted ou
 
 
 # Week 12 Reflection
+Had my meeting with Joe this week. Pretty close to getting the project hosted on python anywhere, gonna work on documentation for setting python anywhere up again if I need to.
+
+# Week 13 Reflection 
+Website is officially hosted and ready to be viewed by the public.the more I test the more i realize the tool are struggling to be parse out large URLs especially those with wildcards in them. For now I might have to angle this towards mostly domain but the tool is at a decent place for the end of semester 2.
 
