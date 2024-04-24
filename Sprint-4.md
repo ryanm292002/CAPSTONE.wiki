@@ -1,0 +1,3 @@
+# Deliverable Statement for the Sprint: A statement or two that defines the purpose of your Sprint
+
+At the end of sprint 3, there is not a ton left. There's a goal of getting the application hosted on the internet whether its through pythonanywhere or some alternative method. Front end refinement is necessary as it should look nicer than it already does, improvement of the menu bar, develop a logo for the site and make the results show up cleaner. 
