@@ -46,21 +46,22 @@ https://www.remove.bg/
 https://www.gimp.org/
 
 
-Logo 
+Logo  <br>
 ![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/97c4402f-cdc5-4112-877a-53015313112a)
 
 
+# Get the webapp hosted publicly 
+At the end of sprint 3 there were alot of problems I was running to in regards to python anywhere. Had to utilize the error logs provided python anywhere to realize the packages/modules were causing the issues because they wernt installed, pretty much needed to create a virtual environment that connects to the web app.
 
+Once the virtual environment is setup through the pythonanywhere bash console and its linked to the webapp you can run the pip commands to install all the packages necessary for the web app to run. From there the web app had no errors in regards to it being hosted. The file structure of python anywhere for flask was setup perfectly so I could upload the app itself to the parent directory (mysite) and then there were folders for templates (html files) and static files (images and css files). 
 
+Virtual ENV:
+![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/5968b224-28c7-45da-ac9f-c5ad35b917c3)
 
-
-
-
-
-
-
-
-
+References:
+https://www.youtube.com/watch?v=6p7GBfHgJq8
+https://www.youtube.com/watch?v=Ad4usj_cTmE
+https://help.pythonanywhere.com/pages/Flask/
 
 
 End Result of Sprint 4:
