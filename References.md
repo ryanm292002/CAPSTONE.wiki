@@ -1,5 +1,6 @@
-- I want to thank any of the references below, at the beginning of this I had basic python experience and little html experience.  Some of these are on sprint reports but some of them aren't, here's the full list of references.
+- I want to thank any of the references below, at the beginning of this I had basic python experience and little html experience.  Some of these are on sprint reports but some of them aren't, here's the full list of references. (shout out to https://www.bibcitation.com/) for decent MLA9 formating.
 
+# Citations
 
     262588213843476. “Python Nslookup.” Gist, https://gist.github.com/gmic/97f991899a6d2544f084. Accessed 24 Apr. 2024.
 
