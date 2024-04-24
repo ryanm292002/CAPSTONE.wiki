@@ -1,1 +1,1 @@
-aa
+- I want to thank any of the references below, at the beginning of this I had basic python experience and little html experience.  Some of these are on sprint reports but some of them aren't, here's the full list of references.
