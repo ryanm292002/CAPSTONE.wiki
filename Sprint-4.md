@@ -15,10 +15,10 @@ At the end of sprint 3, there is not a ton left. There's a goal of getting the a
 Specifically I want to fix the links to each of the pages, having just basic hyper links wont cut it if the tool is to compete. There should be some sort of indicator of what page the user is currently on in the menu buttons and having a hover effect will add additional styling to the buttons. Another item that should be done is having a chunky rectangle as a menu bar dosnt look the greatest so adding border radius to css will help the menu bar aswell as change the page buttons aswell.
 
 References:
-https://www.w3schools.com/css/css_navbar.asp
-https://www.w3schools.com/cssref/css3_pr_border-radius.php
-https://www.w3schools.com/css/css3_borders.asp
-https://www.w3schools.com/cssref/sel_hover.php
+https://www.w3schools.com/css/css_navbar.asp <br> 
+https://www.w3schools.com/cssref/css3_pr_border-radius.php <br> 
+https://www.w3schools.com/css/css3_borders.asp <br> 
+https://www.w3schools.com/cssref/sel_hover.php <br> 
 https://developer.mozilla.org/en-US/docs/Web/CSS/:hover
 
 # Add mx record tool
@@ -27,22 +27,22 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/:hover
 - Using the subprocess package in python its pretty easy for it to run basic cmd commands. 
 
 References:
-https://www.datacamp.com/tutorial/python-subprocess
-https://www.geeksforgeeks.org/python-subprocess-module/
+https://www.datacamp.com/tutorial/python-subprocess <br> 
+https://www.geeksforgeeks.org/python-subprocess-module/ <br> 
 https://gist.github.com/gmic/97f991899a6d2544f084
 
-Function:
+Function: <br> 
 ![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/52209477-39e3-4a7a-902f-e2c7a1d5778b)
 
-Simple as calling the function within the overlaying index function which gets called to when user inputs a domain into url bar (domain variable is set from the domain parse function)
+Simple as calling the function within the overlaying index function which gets called to when user inputs a domain into url bar (domain variable is set from the domain parse function) <br> 
 ![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/d0fe8b85-5b9b-45b8-a931-9ba9d9a708fc)
 
 # Create a logo
 This was one of the easier tasks but for a cybertool seems like a good addition, this also greatly helps the webapp in the sense having a logo can take up alot of blank space that might look pretty stale/boring to the user. The logo itself was generated with AI, but it wasnt as easy as moving it directly to the web app. Using various software linked below I was able to adjust the background and change some of the colors to match the style of the web app.
 
 References:
-https://copilot.microsoft.com/
-https://www.remove.bg/
+https://copilot.microsoft.com/ <br> 
+https://www.remove.bg/ <br> 
 https://www.gimp.org/
 
 
@@ -55,12 +55,12 @@ At the end of sprint 3 there were alot of problems I was running to in regards t
 
 Once the virtual environment is setup through the pythonanywhere bash console and its linked to the webapp you can run the pip commands to install all the packages necessary for the web app to run. From there the web app had no errors in regards to it being hosted. The file structure of python anywhere for flask was setup perfectly so I could upload the app itself to the parent directory (mysite) and then there were folders for templates (html files) and static files (images and css files). 
 
-Virtual ENV:
+Virtual ENV: <br> 
 ![image](https://github.com/ryanm292002/CAPSTONE/assets/71150667/5968b224-28c7-45da-ac9f-c5ad35b917c3)
 
 References:
-https://www.youtube.com/watch?v=6p7GBfHgJq8
-https://www.youtube.com/watch?v=Ad4usj_cTmE
+https://www.youtube.com/watch?v=6p7GBfHgJq8 <br> 
+https://www.youtube.com/watch?v=Ad4usj_cTmE <br> 
 https://help.pythonanywhere.com/pages/Flask/
 
 
